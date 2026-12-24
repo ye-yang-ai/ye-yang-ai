@@ -24,6 +24,7 @@
 
 [![CSDN](https://img.shields.io/badge/CSDN-博客-FC5531?style=for-the-badge&logo=c&logoColor=white)](https://blog.csdn.net/m0_74944090)
 [![GitHub](https://img.shields.io/badge/GitHub-ye--yang--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ye-yang-ai)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-YoungYee04-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/YoungYee04)
 
 <!-- <div align="center">
 
